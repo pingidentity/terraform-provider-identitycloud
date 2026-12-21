@@ -51,6 +51,8 @@ resource "identitycloud_variable" "example" {
 
 Import is supported using the following syntax:
 
+The [`terraform import` command](https://developer.hashicorp.com/terraform/cli/commands/import) can be used, for example:
+
 ```shell
 terraform import identitycloud_variable.example variable_id
 ```
