@@ -19,7 +19,7 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/pingidentity/identitycloud-go-client v0.3.3
-	github.com/sethvargo/go-retry v0.3.0
+	github.com/sethvargo/go-retry v0.7.0
 )
 
 require (
